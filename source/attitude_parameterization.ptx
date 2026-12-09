@@ -113,6 +113,67 @@
       </p>
     </subsection>
 
+    <subsection xml:id="sec-h-inverse-derivative">
+  <title>Inverse Kinematic Matrix and Its Time Derivative</title>
+
+  <p>
+    In rotational kinematics, the transformation matrix <m>\mathbf{H}</m> maps body-frame angular velocities
+    <m>[p,\, q,\, r]^\mathsf{T}</m> to Euler angle rates <m>[\dot{\phi},\, \dot{\theta},\, \dot{\psi}]^\mathsf{T}</m>
+    according to <m>[\dot{\phi},\, \dot{\theta},\, \dot{\psi}]^\mathsf{T} = \mathbf{H}[\,p,\, q,\, r\,]^\mathsf{T}</m>.
+    Using the shorthand <m>s_\alpha = \sin\alpha</m>, <m>c_\alpha = \cos\alpha</m>, and <m>t_\alpha = \tan\alpha</m>,
+    inverting <m>\mathbf{H}</m> expresses the body rates directly in terms of the Euler angle rates.
+  </p>
+
+  <md>
+    <mrow>
+      \mathbf{H}^{-1}
+      &amp;=
+      \begin{bmatrix}
+        1 &amp; 0 &amp; -s_\theta \\
+        0 &amp; c_\phi &amp; s_\phi c_\theta \\
+        0 &amp; -s_\phi &amp; c_\phi c_\theta
+      \end{bmatrix}
+    </mrow>
+    <mrow>
+      \begin{Bmatrix} p \\ q \\ r \end{Bmatrix}
+      &amp;=
+      \mathbf{H}^{-1}
+      \begin{Bmatrix} \dot{\phi} \\ \dot{\theta} \\ \dot{\psi} \end{Bmatrix}
+    </mrow>
+  </md>
+
+  <p>
+    Unlike <m>\mathbf{H}</m>, which becomes singular at <m>\theta = \pm 90^\circ</m> due to division by <m>c_\theta</m>,
+    <m>\mathbf{H}^{-1}</m> contains no <m>1/c_\theta</m> terms and remains well-defined across all attitudes.
+  </p>
+
+  <p>
+    Differentiating <m>\mathbf{H}^{-1}</m> with respect to time via the chain rule yields <m>\dot{\mathbf{H}}^{-1}</m>,
+    which is useful when computing angular accelerations from second derivatives of the Euler angles.
+  </p>
+
+  <md>
+    <mrow>
+      \dot{\mathbf{H}}^{-1}
+      &amp;=
+      \begin{bmatrix}
+        0 &amp; 0 &amp; -\dot{\theta}c_\theta \\
+        0 &amp; -\dot{\phi}s_\phi &amp; \dot{\phi}c_\phi c_\theta - \dot{\theta}s_\phi s_\theta \\
+        0 &amp; -\dot{\phi}c_\phi &amp; -\dot{\phi}s_\phi c_\theta - \dot{\theta}c_\phi s_\theta
+      \end{bmatrix}
+    </mrow>
+    <mrow>
+      \begin{Bmatrix} \dot{p} \\ \dot{q} \\ \dot{r} \end{Bmatrix}
+      &amp;=
+      \dot{\mathbf{H}}^{-1}
+      \begin{Bmatrix} \dot{\phi} \\ \dot{\theta} \\ \dot{\psi} \end{Bmatrix}
+      +
+      \mathbf{H}^{-1}
+      \begin{Bmatrix} \ddot{\phi} \\ \ddot{\theta} \\ \ddot{\psi} \end{Bmatrix}
+    </mrow>
+  </md>
+</subsection>
+
     <subsection xml:id="subsec-screw-rotation">
       <title>Screw Rotation</title>
 

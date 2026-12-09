@@ -1,2 +1,2 @@
-# This file was automatically generated with PreTeXt 2.37.2.dev20260331072748.
-pretext == 2.37.2.dev20260331072748
+# This file was automatically generated with PreTeXt 2.59.0.
+pretext == 2.59.0

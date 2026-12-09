@@ -90,6 +90,7 @@
   <li>December 5th, 2025 - Fixed the aircraft dynamics equations as there was a sign error. Updated changes needed onto Github.</li>
   <li>August 18th, 2026 - Started the conversion from LaTeX to PreTeXt.</li>
   <li>September 8th, 2026 - Conversion to PreTeXt completed with few changes made to ease the transition. </li>
+  <li>December 9th, 2026 - Added the inverse kinematic matrix and its time derivative section for Euler Angles.</li>
 </ol>
     </p>
   </section>
