@@ -185,4 +185,10 @@
       </tabular>
     </table>
   </section>
+  <section>
+    <title>Assignments</title>
+    <ol>
+      <li><p>Create a BDD and IBD for a spacecraft mission to the sun</p></li>
+    </ol>
+    </section>
 </chapter>

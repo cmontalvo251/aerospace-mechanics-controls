@@ -23,6 +23,7 @@
     <xi:include href="./external_models.ptx"/>
     <xi:include href="./forces_moments.ptx"/>
     <xi:include href="./orbital_elements.ptx"/>
+    <xi:include href="./combustion.ptx"/>
     <xi:include href="./numerical_integration.ptx"/>
     <xi:include href="./lti.ptx"/>
     <xi:include href="./laplace.ptx"/>
@@ -35,6 +36,7 @@
     <xi:include href="./sys_eng.ptx"/>
     <xi:include href="./cubesat_design.ptx"/>
     <xi:include href="./aircraft_design.ptx"/>
+    <xi:include href="./rocket_design.ptx"/>
 
     <!--Include Results and Discussion chapters-->
     <xi:include href="./conclusions.ptx"/>

@@ -416,4 +416,10 @@
       </me>
     </subsection>
   </section>
+  <section>
+    <title>Assignments</title>
+    <ol>
+      <li><p>Design a rocket in Kerbal Space Program and compute the dV of the main stage rocket at sea-level and in a vacuum. Comment on the differences.</p></li>
+      </ol>
+    </section>
 </chapter>

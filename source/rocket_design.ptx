@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<chapter xml:id="rocket-design" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Rocket Design</title>
+
+  <introduction>
+    <p>
+      This chapter provides a comprehensive guide on designing rockets. It covers the principles of rocket propulsion, vehicle selection, structural weight estimation, aerodynamics, stability, and pre-flight procedures. Many principles for large rocket design can be applied to smaller model rockets but understand that many of the aerodynamic principles are not quite well defined for slow and small rockets.
+    </p>
+  </introduction>
+
+  <section> 
+    <title>Assignments</title>
+    <ol>
+      <li><p>Find an A, H and O Motor on Chris Rocketry and analyze the thrust curve. Compute average thrust, burn time, total impulse, specific impulse, propellant mass, average mass flow rate and effective exhaust velocity for each motor. Include a screenshot of the thrust curve and a table with all of your parameters.</p></li>
+      <li><p>Calculate the stability margin of a rocket using OpenRocket</p></li>
+    </ol>
+  </section>
+</chapter>
