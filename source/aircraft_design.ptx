@@ -396,6 +396,273 @@
     </ol>
   </section>
 
+  <section xml:id="sec-flight-day-checklist">
+    <title>Aircraft Pre-Flight &amp; Flight Day Checklist</title>
+
+    <!-- =================================================================== -->
+    <!-- PAGE 1: PRE-FLIGHT CHECK                                            -->
+    <!-- =================================================================== -->
+    <subsection xml:id="pre-flight-check">
+      <title>Pre-Flight Check</title>
+
+      <tabular bottom="minor" top="minor" left="minor" right="minor">
+        <row>
+          <cell><c>Name:</c></cell>
+          <cell><c>JAG Number:</c></cell>
+          <cell><c>Aircraft Name:</c></cell>
+        </row>
+        <row>          
+          <cell><c></c></cell>
+          <cell><c></c></cell>
+          <cell><c></c></cell>
+        </row>
+      </tabular>
+
+      <p/>
+
+      <tabular bottom="minor" top="minor" left="minor" right="minor">
+        <col width="12%"/>
+        <col width="12%"/>
+        <col width="76%"/>
+        <row header="yes" bottom="medium">
+          <cell>Initials (Individual)</cell>
+          <cell>Initials (Officer)</cell>
+          <cell>Pre-Flight Task</cell>
+        </row>
+        <row>
+          <cell/>
+          <cell/>
+          <cell>
+            <p>
+              <alert>Payload and Battery Integration Test:</alert> Confirm payload and flight/motor battery mount securely without shifting, and verify the payload powers on cleanly with its intended power supply.
+            </p>
+          </cell>
+        </row>
+        <row>
+          <cell/>
+          <cell/>
+          <cell>
+            <p>
+              <alert>Servo Wiring &amp; Direction Test:</alert> Verify servos are plugged into the correct channels and polarity (brown/black = ground, red/orange = power, white/yellow = signal). Confirm control surfaces deflect in the proper direction for pitch, roll, and yaw inputs.
+            </p>
+          </cell>
+        </row>
+        <row>
+          <cell/>
+          <cell/>
+          <cell>
+            <p>
+              <alert>Wing Tip &amp; Longitudinal Center of Mass Check:</alert> Lift the aircraft at the wing tips and verify the wings show no structural distress or flex damage, while checking longitudinal balance/CG location.
+            </p>
+          </cell>
+        </row>
+        <row>
+          <cell/>
+          <cell/>
+          <cell>
+            <p>
+              <alert>Lateral Center of Mass Check:</alert> Pick the aircraft up along the longitudinal centerline and verify it does not roll/rock noticeably to the left or right.
+            </p>
+          </cell>
+        </row>
+        <row>
+          <cell/>
+          <cell/>
+          <cell>
+            <p>
+              <alert>Landing Mechanism Stress Test:</alert> Apply 3<m>\times</m> aircraft weight to the landing gear/airframe interface and inspect gear mounts, struts, and fuselage for cracks, bending, or delamination.
+            </p>
+          </cell>
+        </row>
+        <row>
+          <cell/>
+          <cell/>
+          <cell>
+            <p>
+              <alert>Airframe, Control Horn &amp; Fastener Integrity:</alert> Check control horns, pushrods/clevises, wing bolts/rubber bands, motor mount screws, and coverings/joints; ensure all adhesives and epoxies are fully cured.
+            </p>
+          </cell>
+        </row>
+        <row>
+          <cell/>
+          <cell/>
+          <cell>
+            <p>
+              <alert>Launch Method &amp; Photo Documentation:</alert> Circle launch method: <c>Runway / Taxi</c> or <c>Hand Launch</c>. If hand launching, attach a photo showing grip and throwing technique.
+            </p>
+          </cell>
+        </row>
+      </tabular>
+
+      <p/>
+
+      <paragraphs>
+        <title>Aircraft &amp; Powertrain Specs</title>
+        <tabular bottom="minor" top="minor" left="minor" right="minor">
+          <col width="34%"/>
+          <col width="22%"/>
+          <col width="22%"/>
+          <col width="22%"/>
+          <row header="yes" bottom="medium">
+            <cell>Parameter</cell>
+            <cell>Primary Config</cell>
+            <cell>Backup 1</cell>
+            <cell>Backup 2</cell>
+          </row>
+          <row>
+            <cell>All-Up Weight (AUW)</cell>
+            <cell/>
+            <cell/>
+            <cell/>
+          </row>
+          <row>
+            <cell>Battery (Cell Count / mAh / C-Rating)</cell>
+            <cell/>
+            <cell/>
+            <cell/>
+          </row>
+          <row>
+            <cell>Motor / Prop Size &amp; Pitch</cell>
+            <cell/>
+            <cell/>
+            <cell/>
+          </row>
+          <row>
+            <cell>Target CG Location</cell>
+            <cell/>
+            <cell/>
+            <cell/>
+          </row>
+        </tabular>
+      </paragraphs>
+
+      <p/>
+
+      <paragraphs>
+        <title>Pre-Flight Approval</title>
+        <tabular bottom="minor" top="minor" left="minor" right="minor">
+          <row>
+            <cell><c>Signature (Individual):</c></cell>
+            <cell><c>Signature (Officer):</c></cell>
+            <cell><c>Date:</c></cell>
+          </row>
+          <row>          
+          <cell><c></c></cell>
+          <cell><c></c></cell>
+          <cell><c></c></cell>
+        </row>
+        </tabular>
+      </paragraphs>
+    </subsection>
+
+    <!-- =================================================================== -->
+    <!-- PAGE 2: FLIGHT DAY CHECKLIST                                        -->
+    <!-- =================================================================== -->
+    <subsection xml:id="flight-day-checklist">
+      <title>Flight Day Checklist</title>
+      
+      <tabular bottom="minor" top="minor" left="minor" right="minor">
+        <col width="12%"/>
+        <col width="12%"/>
+        <col width="76%"/>
+        <row header="yes" bottom="medium">
+          <cell>Initials (Individual)</cell>
+          <cell>Initials (Officer)</cell>
+          <cell>Flight Day Task</cell>
+        </row>
+        <row>
+          <cell/>
+          <cell/>
+          <cell>
+            <p>
+              <alert>Full-Throttle + Servo Load Test &amp; Prop Check:</alert> Restraining the aircraft safely, run motor to full throttle while actuating servos simultaneously to verify battery and ESC current ratings are not exceeded. Confirm propeller is snug, undamaged, and facing the correct direction.
+            </p>
+          </cell>
+        </row>
+        <row>
+          <cell/>
+          <cell/>
+          <cell>
+            <p>
+              <alert>Transmitter, Link &amp; Failsafe Check:</alert> Confirm transmitter battery voltage, proper model memory selection, clean control link, and safe motor/control failsafe behavior if signal is lost.
+            </p>
+          </cell>
+        </row>
+        <row>
+          <cell/>
+          <cell/>
+          <cell>
+            <p>
+              <alert>Taxi Test or Hand-Launch Readiness:</alert> For wheeled aircraft, taxi across the ground and verify straight tracking and steering response. For hand-launched aircraft, verify grip, clearance, and throw path match the documented photo.
+            </p>
+          </cell>
+        </row>
+      </tabular>
+
+      <p/>
+
+      <paragraphs>
+        <title>STOP: DO NOT CONTINUE WITHOUT OFFICER INITIALS</title>
+        <tabular bottom="minor" top="minor" left="minor" right="minor">
+          <row>
+            <cell><c>Officer Initials:</c></cell>
+          </row>
+          <row>
+            <cell><c></c></cell>
+          </row>
+        </tabular>
+      </paragraphs>
+
+      <p/>
+
+      <tabular bottom="minor" top="minor" left="minor" right="minor">
+        <col width="12%"/>
+        <col width="12%"/>
+        <col width="76%"/>
+        <row header="yes" bottom="medium">
+          <cell>Initials (Individual)</cell>
+          <cell>Initials (Officer)</cell>
+          <cell>Final Flight Line Task</cell>
+        </row>
+        <row>
+          <cell/>
+          <cell/>
+          <cell>
+            <p>
+              <alert>Final Power, Payload &amp; Canopy/Hatch Lock:</alert> Re-verify payload power status, secure hatches/canopies/payload bays, and keep clear of the propeller arc once energized.
+            </p>
+          </cell>
+        </row>
+        <row>
+          <cell/>
+          <cell/>
+          <cell>
+            <p>
+              <alert>Flight Line &amp; Spotter Clearance:</alert> Confirm wind direction, runway/flight-area clearance, spotter assignment, and Flight Safety / Range Officer approval prior to takeoff.
+            </p>
+          </cell>
+        </row>
+      </tabular>
+
+      <p/>
+
+      <paragraphs>
+        <title>Final Approval for Flight</title>
+        <tabular bottom="minor" top="minor" left="minor" right="minor">
+          <row>
+            <cell><c>Signature (Individual):</c></cell>
+            <cell><c>Signature (Officer):</c></cell>
+            <cell><c>Date:</c></cell>
+          </row>
+          <row>          
+            <cell><c></c></cell>
+            <cell><c></c></cell>
+            <cell><c></c></cell></row>
+        </tabular>
+      </paragraphs>
+    </subsection>
+    </section>
+
 <section xml:id="sec-helpful-aircraft-equations" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Helpful Aircraft Equations</title>
 
