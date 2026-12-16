@@ -325,79 +325,12 @@
     </p>
   </section>
 
-  <section xml:id="sec-flying">
-    <title>Flying</title>
-
-    <p>
-      Before you fly I recommend finding a pilot will more experience than yourself to check out the aircraft and make sure the aircraft has been built properly. You may even want to discuss your initial design before you even begin building to make sure there are no major critical issues. If you want to fly the aircraft yourself I suggest flying an aircraft using a simulator. My recommendation is the free program CRRCSim <xref ref="CRRCSim"/>. It is not a great simulator by any means but it will at least familiarize yourself with aircraft controls. Before you fly make sure to build yourself a pre and post flight check list. I've included my pre and post flight check list that I use before every flight test.
-    </p>
-
-    <p>
-      <strong>Day Before Flight Checklist</strong>
-    </p>
-    <ol>
-      <li><p>Assess the weather to ensure acceptable flight conditions</p>
-        <ol>
-          <li><p>No strong winds (anything over half your stall speed is too fast)</p></li>
-          <li><p>No rain or lighting</p></li>
-        </ol>
-      </li>
-      <li><p>State and confirm the purpose of the flight test - Set clear goals the aircraft should complete before test</p></li>
-      <li><p>Check for damage to the plane and if the moving parts are secured including motor and electronic speed control and all components</p></li>
-      <li><p>Check for a full battery charge on plane and controller; charge all electronics if not fully charged</p></li>
-      <li><p>Perform Ground Safety Check List</p></li>
-      <li><p>Take note of items that need to be repaired even if the flight test is not implemented</p></li>
-    </ol>
-
-    <p>
-      <strong>Ground Safety Check List</strong>
-    </p>
-    <ol>
-      <li><p>Ensure that propellor is off</p></li>
-      <li><p>Turn on TX</p></li>
-      <li><p>Connect battery to aircraft</p></li>
-      <li><p>Ensure all control surfaces are operational and moving the correct way</p></li>
-      <li><p>Spin up motor and be sure that motor is spinning the correct way</p></li>
-      <li><p>Perform a range check where pilot moves control surfaces with 50% or more throttle while walking away from aircraft. Ensure that pilot can move at least 300 feet away without any dropouts.</p></li>
-      <li><p>Remove battery and install propeller</p></li>
-      <li><p>Reconnect battery.</p></li>
-      <li><p>Using safety glasses, apply full throttle to TX and ensure that adequate thrust is generated to fly aircraft. Leave full throttle applied for at least 30 seconds to be sure no component fails. Better to fail on the ground than in the air.</p></li>
-    </ol>
-
-    <p>
-      <strong>Preflight Checklist</strong>
-    </p>
-    <ol>
-      <li><p>Perform all “Day Before Flight” Checks</p></li>
-      <li><p>Perform Ground Safety Checks</p></li>
-      <li><p>Check for any damage to any components including the battery</p></li>
-      <li><p>Install Prop</p></li>
-      <li><p>Turn on TX</p></li>
-      <li><p>Plug in main battery</p></li>
-      <li><p>Confirm flight time and range distance</p></li>
-      <li><p>Clear obstructions and make sure there is clear space for takeoff and landing</p></li>
-      <li><p>Arm TX if the TX has an arm switch</p></li>
-      <li><p>Ensure all control surfaces are operational and moving the correct way</p></li>
-      <li><p>Apply throttle and fly</p></li>
-      <li><p>Upon landing do everything in reverse order</p></li>
-    </ol>
-
-    <p>
-      <strong>Post Flight checklist</strong>
-    </p>
-    <ol>
-      <li><p>Check plane for any damage</p></li>
-      <li><p>Check all moving parts are still secured</p></li>
-      <li><p>Check for battery overheating, discoloration, warping, or swelling</p></li>
-      <li><p>Check battery usage with a voltmeter</p></li>
-      <li><p>Check if the plane is able to power on again</p></li>
-      <li><p>Have PIC (pilot in command) give a post flight assessment</p></li>
-      <li><p>Put batteries in LiPo storage</p></li>
-    </ol>
-  </section>
-
-  <section xml:id="sec-flight-day-checklist">
+<section xml:id="sec-flight-day-checklist">
     <title>Aircraft Pre-Flight &amp; Flight Day Checklist</title>
+
+     <p>
+      Before you fly I recommend finding a pilot with more experience than yourself to check out the aircraft and make sure the aircraft has been built properly. You may even want to discuss your initial design before you even begin building to make sure there are no major critical issues. If you want to fly the aircraft yourself I suggest flying an aircraft using a simulator. My recommendation is the free program CRRCSim <xref ref="CRRCSim"/>. It is not a great simulator by any means but it will at least familiarize yourself with aircraft controls. Before you fly make sure to perform ground and safety checks. I recommend printing and filling out the form below.
+    </p>
 
     <!-- =================================================================== -->
     <!-- PAGE 1: PRE-FLIGHT CHECK                                            -->
@@ -447,6 +380,15 @@
             </p>
           </cell>
         </row>
+	<row>
+	  <cell/>
+	  <cell/>
+	  <cell>
+	    <p>
+	      <alert>Full-Throttle + Servo Load Test &amp; Prop Check:</alert> Restraining the aircraft safely, run motor to full throttle while actuating servos simultaneously to verify battery and ESC current ratings are not exceeded. Confirm propeller is snug, undamaged, and spinning the correct direction. Check for battery or motor overheating. If you can't touch the motor for more than a second or too it's too hot.
+	    </p>
+	  </cell>
+	</row>
         <row>
           <cell/>
           <cell/>
@@ -488,7 +430,7 @@
           <cell/>
           <cell>
             <p>
-              <alert>Launch Method &amp; Photo Documentation:</alert> Circle launch method: <c>Runway / Taxi</c> or <c>Hand Launch</c>. If hand launching, attach a photo showing grip and throwing technique.
+              <alert>Launch Method :</alert> Circle launch method: <c>Runway / Taxi</c> or <c>Hand Launch</c>. 
             </p>
           </cell>
         </row>
@@ -533,6 +475,13 @@
             <cell/>
             <cell/>
           </row>
+          <row>
+            <cell>Estimated CP Location</cell>
+            <cell/>
+            <cell/>
+            <cell/>
+          </row>
+
         </tabular>
       </paragraphs>
 
@@ -555,6 +504,22 @@
       </paragraphs>
     </subsection>
 
+    <subsection xml:id="subsec-DayBeforeFlightChecklist">
+      <title>Day Before Flight Checklist</title>
+    <ol>
+      <li><p>Assess the weather to ensure acceptable flight conditions</p>
+        <ol>
+          <li><p>No strong winds (anything over half your stall speed is too fast)</p></li>
+          <li><p>No rain or lighting</p></li>
+        </ol>
+      </li>
+      <li><p>State and confirm the purpose of the flight test - Set clear goals the aircraft should complete before test</p></li>
+      <li><p>Check for damage to the plane and if the moving parts are secured including motor and electronic speed control and all components</p></li>
+      <li><p>Check for a full battery charge on plane and controller; charge all electronics if not fully charged</p></li>
+      <li><p>Take note of items that need to be repaired even if the flight test is not implemented</p></li>
+    </ol>
+  </subsection>
+
     <!-- =================================================================== -->
     <!-- PAGE 2: FLIGHT DAY CHECKLIST                                        -->
     <!-- =================================================================== -->
@@ -570,12 +535,21 @@
           <cell>Initials (Officer)</cell>
           <cell>Flight Day Task</cell>
         </row>
-        <row>
+	<row>
           <cell/>
           <cell/>
           <cell>
             <p>
-              <alert>Full-Throttle + Servo Load Test &amp; Prop Check:</alert> Restraining the aircraft safely, run motor to full throttle while actuating servos simultaneously to verify battery and ESC current ratings are not exceeded. Confirm propeller is snug, undamaged, and facing the correct direction.
+              <alert>Initial Inspection:</alert> Check for any damage to any components including the battery. Confirm propeller is snug and undamaged.
+            </p>
+          </cell>
+        </row>
+	<row>
+          <cell/>
+          <cell/>
+          <cell>
+            <p>
+              <alert>Servo Deflection:</alert> Actuate all servos to verify they are rotating adequately and in the right direction. 
             </p>
           </cell>
         </row>
@@ -584,7 +558,25 @@
           <cell/>
           <cell>
             <p>
-              <alert>Transmitter, Link &amp; Failsafe Check:</alert> Confirm transmitter battery voltage, proper model memory selection, clean control link, and safe motor/control failsafe behavior if signal is lost.
+              <alert>Full-Throttle + Servo Load Test &amp; Prop Check:</alert> Restraining the aircraft safely and wearing safety glasses, run motor to full throttle while actuating servos simultaneously to verify battery and ESC current ratings are not exceeded. Verify that prop is spinning the right direction. Run full throttle for at least 10 seconds to be sure no component fails. Check for battery or motor overheating. If you can't touch the motor for more than a second or too it's too hot.
+            </p>
+          </cell>
+        </row>
+        <row>
+          <cell/>
+          <cell/>
+          <cell>
+            <p>
+              <alert>Transmitter, Link, Range &amp; Failsafe Check:</alert> Confirm transmitter battery voltage, proper model memory selection, clean control link, and safe motor/control failsafe behavior if signal is lost. Perform a range check where pilot moves control surfaces with 50% or more throttle while walking away from aircraft. Ensure that pilot can move at least 300 feet away without any dropouts.
+            </p>
+          </cell>
+        </row>
+	<row>
+          <cell/>
+          <cell/>
+          <cell>
+            <p>
+              <alert>Wingtip &amp; Stability Test:</alert> Lift the aircraft at the wing tips while grabbing the quarter chord point to verify the wings show no structural distress or flex damage. In addition check longitudinal balance/CG location. Repeat the test grabbing the nose and tail to test the lateral center of balance.
             </p>
           </cell>
         </row>
@@ -596,33 +588,6 @@
               <alert>Taxi Test or Hand-Launch Readiness:</alert> For wheeled aircraft, taxi across the ground and verify straight tracking and steering response. For hand-launched aircraft, verify grip, clearance, and throw path match the documented photo.
             </p>
           </cell>
-        </row>
-      </tabular>
-
-      <p/>
-
-      <paragraphs>
-        <title>STOP: DO NOT CONTINUE WITHOUT OFFICER INITIALS</title>
-        <tabular bottom="minor" top="minor" left="minor" right="minor">
-          <row>
-            <cell><c>Officer Initials:</c></cell>
-          </row>
-          <row>
-            <cell><c></c></cell>
-          </row>
-        </tabular>
-      </paragraphs>
-
-      <p/>
-
-      <tabular bottom="minor" top="minor" left="minor" right="minor">
-        <col width="12%"/>
-        <col width="12%"/>
-        <col width="76%"/>
-        <row header="yes" bottom="medium">
-          <cell>Initials (Individual)</cell>
-          <cell>Initials (Officer)</cell>
-          <cell>Final Flight Line Task</cell>
         </row>
         <row>
           <cell/>
@@ -644,23 +609,55 @@
         </row>
       </tabular>
 
+      <p/>     
+
+    </subsection>
+
+    <subsection xml:id="post-flight-day-checklist">
+      <title>Post Flight Checklist</title>
+      
+      <tabular bottom="minor" top="minor" left="minor" right="minor">
+        <col width="12%"/>
+        <col width="12%"/>
+        <col width="76%"/>
+        <row header="yes" bottom="medium">
+          <cell>Initials (Individual)</cell>
+          <cell>Initials (Officer)</cell>
+          <cell>Post Flight Task</cell>
+        </row>
+	<row>
+          <cell/>
+          <cell/>
+          <cell>
+            <p>
+              <alert>Aircraft Inspection:</alert> Check for any damage to any components including the battery. Confirm propeller is snug and undamaged. 
+            </p>
+          </cell>
+        </row>
+	<row>
+          <cell/>
+          <cell/>
+          <cell>
+            <p>
+              <alert>Servo Deflection:</alert> Actuate all servos to verify they are rotating adequately and in the right direction. 
+            </p>
+          </cell>
+        </row>
+	<row>
+          <cell/>
+          <cell/>
+          <cell>
+            <p>
+              <alert>Propulsion Inspection:</alert>	Check for battery or motor overheating. If you can't touch the motor for more than a second or too it's too hot. Check battery usage with a voltmeter.
+            </p>
+          </cell>
+        </row>
+      </tabular>
+
       <p/>
 
-      <paragraphs>
-        <title>Final Approval for Flight</title>
-        <tabular bottom="minor" top="minor" left="minor" right="minor">
-          <row>
-            <cell><c>Signature (Individual):</c></cell>
-            <cell><c>Signature (Officer):</c></cell>
-            <cell><c>Date:</c></cell>
-          </row>
-          <row>          
-            <cell><c></c></cell>
-            <cell><c></c></cell>
-            <cell><c></c></cell></row>
-        </tabular>
-      </paragraphs>
     </subsection>
+    
     </section>
 
 <section xml:id="sec-helpful-aircraft-equations" xmlns:xi="http://www.w3.org/2001/XInclude">
